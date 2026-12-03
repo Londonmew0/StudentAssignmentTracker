@@ -130,3 +130,29 @@ Windows PowerShell users can alternatively run:
 
 The tests cover assignment creation, completion status,
 input validation, and assignment storage.
+## Sprint 3: Personal Notes
+
+The Student Assignment Tracker allows students to save
+personal notes, study reminders, and project ideas.
+
+### Personal Notes Features
+
+- Create notes with a title and content.
+- Display previously saved notes.
+- Delete notes with confirmation.
+- Validate empty input fields.
+- Preserve notes after refreshing the website.
+- Store notes separately from assignments.
+
+### Code Design
+
+- noteManager.js handles note creation, validation,
+  deletion, and storage.
+- notes.js handles the user interface and form events.
+- Storage dependency injection allows automated testing
+  without requiring browser local storage.
+
+### Automated Testing
+
+The project includes 15 personal notes tests covering
+note creation, validation, deletion, and storage.
