@@ -130,3 +130,32 @@ Windows PowerShell users can alternatively run:
 
 The tests cover assignment creation, completion status,
 input validation, and assignment storage.
+## Sprint 3: Assignment Calendar
+
+The Student Assignment Tracker includes an interactive
+monthly calendar that displays assignments on their
+scheduled due dates.
+
+### Calendar Features
+
+- Monthly calendar displaying assignment due dates.
+- Previous and next month navigation.
+- Automatic navigation between years.
+- Highlighting of the current date.
+- Blue labels for incomplete assignments.
+- Green labels for completed assignments.
+- Automatic updates when assignments are added,
+  completed, or deleted.
+- Responsive calendar layout.
+
+### Code Design
+
+The calendar calculations are separated into
+calendarManager.js to follow the Single Responsibility
+Principle (SRP).
+
+### Testing
+
+Fourteen automated calendar tests verify date formatting,
+month lengths, leap years, assignment filtering, and
+month navigation.
