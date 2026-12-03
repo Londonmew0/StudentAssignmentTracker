@@ -174,3 +174,252 @@ footer {
 .assignment-item .delete-button:hover {
     background-color: #b02a37;
 }
+
+/* =========================
+   Personal Notes Section
+   ========================= */
+
+.notes-section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+/* Notes form */
+#noteForm {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+/* Note labels */
+#noteForm label {
+    font-weight: bold;
+}
+
+/* Note input fields */
+#noteForm input,
+#noteForm textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+/* Allow vertical resizing */
+#noteForm textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* Save note button */
+#noteForm button {
+    background-color: #193b60;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#noteForm button:hover {
+    background-color: #285580;
+}
+
+/* Individual saved notes */
+.note-item {
+    background-color: #f8f9fa;
+    border-left: 5px solid #193b60;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+/* Note title */
+.note-item h3 {
+    color: #193b60;
+    margin-top: 0;
+}
+
+/* Preserve line breaks in notes */
+.note-content {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    line-height: 1.6;
+}
+
+/* Delete note button */
+.note-delete-button {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.note-delete-button:hover {
+    background-color: #b02a37;
+}
+
+/* Note validation errors */
+#noteErrorMessage {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+/* Responsive notes section */
+@media screen and (max-width: 600px) {
+
+    .notes-section {
+        padding: 15px;
+    }
+
+    .note-item {
+        padding: 10px;
+    }
+}
+/* ==========================================
+   Assignment Calendar
+   ========================================== */
+
+.calendar-section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+/* Calendar navigation */
+.calendar-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+/* Previous and next buttons */
+.calendar-navigation button {
+    background-color: #193b60;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.calendar-navigation button:hover {
+    background-color: #285580;
+}
+
+/* Month and year heading */
+.calendar-navigation h3 {
+    text-align: center;
+    margin: 0;
+}
+
+/* Create seven calendar columns */
+.calendar-weekdays,
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 5px;
+}
+
+/* Days of the week */
+.calendar-weekdays div {
+    text-align: center;
+    font-weight: bold;
+    padding: 10px 0;
+}
+
+/* Individual calendar date boxes */
+.calendar-day {
+    min-height: 90px;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #f8f9fa;
+    overflow-wrap: anywhere;
+    box-sizing: border-box;
+}
+
+/* Empty calendar boxes */
+.calendar-day.empty {
+    background-color: #eeeeee;
+}
+
+/* Highlight today's date */
+.calendar-day.today {
+    border: 2px solid #193b60;
+    background-color: #eaf2ff;
+}
+
+/* Incomplete assignments */
+.calendar-assignment {
+    background-color: #193b60;
+    color: white;
+    font-size: 12px;
+    padding: 5px;
+    margin-top: 5px;
+    border-radius: 4px;
+}
+
+/* Completed assignments */
+.calendar-assignment.completed {
+    background-color: #27ae60;
+    text-decoration: line-through;
+}
+
+/* Calendar color legend */
+.calendar-legend {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+.legend-incomplete,
+.legend-completed {
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+.legend-incomplete {
+    background-color: #193b60;
+}
+
+.legend-completed {
+    background-color: #27ae60;
+}
+
+/* Responsive calendar layout */
+@media screen and (max-width: 600px) {
+
+    .calendar-day {
+        min-height: 65px;
+        padding: 3px;
+    }
+
+    .calendar-assignment {
+        font-size: 10px;
+        padding: 3px;
+    }
+
+    .calendar-weekdays div {
+        font-size: 12px;
+    }
+
+    .calendar-navigation button {
+        padding: 8px;
+    }
+}
