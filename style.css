@@ -314,3 +314,112 @@ footer {
         padding: 8px;
     }
 }
+/* ==========================================
+   Personal Notes Section
+   ========================================== */
+
+.notes-section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+/* Personal notes form */
+
+#noteForm {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+#noteForm label {
+    font-weight: bold;
+}
+
+#noteForm input,
+#noteForm textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+#noteForm textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+#noteForm button {
+    background-color: #193b60;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#noteForm button:hover {
+    background-color: #285580;
+}
+
+/* Saved personal notes */
+
+.note-item {
+    background-color: #f8f9fa;
+    border-left: 5px solid #193b60;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.note-item h3 {
+    color: #193b60;
+    margin-top: 0;
+}
+
+.note-content {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    line-height: 1.6;
+}
+
+/* Delete note button */
+
+.note-delete-button {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.note-delete-button:hover {
+    background-color: #b02a37;
+}
+
+/* Note validation message */
+
+#noteErrorMessage {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+/* Mobile layout */
+
+@media screen and (max-width: 600px) {
+
+    .notes-section {
+        padding: 15px;
+    }
+
+    .note-item {
+        padding: 10px;
+    }
+}
