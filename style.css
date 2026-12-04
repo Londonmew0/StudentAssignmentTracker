@@ -174,3 +174,143 @@ footer {
 .assignment-item .delete-button:hover {
     background-color: #b02a37;
 }
+/* ==========================================
+   Assignment Calendar
+   ========================================== */
+
+.calendar-section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+/* Calendar navigation */
+
+.calendar-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.calendar-navigation button {
+    background-color: #193b60;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.calendar-navigation button:hover {
+    background-color: #285580;
+}
+
+.calendar-navigation h3 {
+    text-align: center;
+    margin: 0;
+}
+
+/* Seven-column calendar grid */
+
+.calendar-weekdays,
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 5px;
+}
+
+.calendar-weekdays div {
+    text-align: center;
+    font-weight: bold;
+    padding: 10px 0;
+}
+
+/* Individual calendar days */
+
+.calendar-day {
+    min-height: 90px;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #f8f9fa;
+    overflow-wrap: anywhere;
+    box-sizing: border-box;
+}
+
+.calendar-day.empty {
+    background-color: #eeeeee;
+}
+
+/* Highlight today's date */
+
+.calendar-day.today {
+    border: 2px solid #193b60;
+    background-color: #eaf2ff;
+}
+
+/* Assignments displayed on calendar */
+
+.calendar-assignment {
+    background-color: #193b60;
+    color: white;
+    font-size: 12px;
+    padding: 5px;
+    margin-top: 5px;
+    border-radius: 4px;
+}
+
+.calendar-assignment.completed {
+    background-color: #27ae60;
+    text-decoration: line-through;
+}
+
+/* Calendar legend */
+
+.calendar-legend {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+.legend-incomplete,
+.legend-completed {
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+.legend-incomplete {
+    background-color: #193b60;
+}
+
+.legend-completed {
+    background-color: #27ae60;
+}
+
+/* Mobile calendar layout */
+
+@media screen and (max-width: 600px) {
+
+    .calendar-day {
+        min-height: 65px;
+        padding: 3px;
+    }
+
+    .calendar-assignment {
+        font-size: 10px;
+        padding: 3px;
+    }
+
+    .calendar-weekdays div {
+        font-size: 12px;
+    }
+
+    .calendar-navigation button {
+        padding: 8px;
+    }
+}
