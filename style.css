@@ -1,65 +1,146 @@
+/* ==========================================
+   General Website Styling
+   ========================================== */
 
 * {
-    margin: 0;
-    padding: 0;
     box-sizing: border-box;
 }
 
 body {
-    font-family: Arial, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
     background-color: #f4f6f9;
     color: #333;
+    margin: 0;
+    padding: 0;
     line-height: 1.6;
 }
 
 header {
-    background-color: #2c3e50;
+    background-color: #193b60;
     color: white;
     text-align: center;
-    padding: 30px 20px;
+    padding: 25px 15px;
 }
 
 header h1 {
-    margin-bottom: 10px;
+    margin: 0;
+}
+
+header p {
+    margin: 5px 0 0;
 }
 
 main {
-    max-width: 900px;
-    margin: 30px auto;
-    padding: 20px;
-}
-
-section {
-    background-color: white;
-    padding: 25px;
-    margin-bottom: 25px;
-    border-radius: 10px;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 15px;
 }
 
 h2 {
-    margin-bottom: 20px;
-    color: #2c3e50;
+    color: #193b60;
+    margin-top: 0;
 }
 
-form {
+footer {
+    background-color: #193b60;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+footer p {
+    margin: 0;
+}
+
+
+/* ==========================================
+   Assignment Dashboard
+   ========================================== */
+
+.dashboard-section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.dashboard-card {
+    padding: 20px 10px;
+    border-radius: 8px;
+    text-align: center;
+    border-bottom: 4px solid;
+}
+
+.dashboard-card h3 {
+    font-size: 36px;
+    margin: 0 0 10px;
+}
+
+.dashboard-card p {
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Total assignments */
+.total-card {
+    background-color: #eaf0f8;
+    color: #193b60;
+}
+
+/* Completed assignments */
+.completed-card {
+    background-color: #e8f5e9;
+    color: #21854b;
+}
+
+/* Incomplete assignments */
+.incomplete-card {
+    background-color: #fff4dc;
+    color: #a36b12;
+}
+
+/* Overdue assignments */
+.overdue-card {
+    background-color: #fce8e8;
+    color: #c53030;
+}
+
+
+/* ==========================================
+   Assignment Form
+   ========================================== */
+
+.assignment-form {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+#assignmentForm {
     display: flex;
     flex-direction: column;
+    gap: 10px;
 }
 
 label {
-    margin-top: 12px;
-    margin-bottom: 5px;
     font-weight: bold;
 }
 
 input,
 textarea {
-    padding: 12px;
+    width: 100%;
+    padding: 10px;
     border: 1px solid #ccc;
     border-radius: 5px;
+    font-family: inherit;
     font-size: 16px;
-    font-family: Arial, sans-serif;
 }
 
 textarea {
@@ -67,69 +148,68 @@ textarea {
     resize: vertical;
 }
 
+input:focus,
+textarea:focus {
+    outline: 2px solid #193b60;
+    outline-offset: 1px;
+}
+
 button {
-    background-color: #3498db;
+    background-color: #193b60;
     color: white;
     border: none;
-    padding: 12px;
-    margin-top: 20px;
+    padding: 12px 15px;
     border-radius: 5px;
-    font-size: 16px;
     cursor: pointer;
+    font-size: 15px;
+    font-family: inherit;
 }
 
 button:hover {
-    background-color: #2980b9;
+    background-color: #285580;
 }
 
 #errorMessage {
-    color: red;
-    margin-top: 10px;
+    color: #dc3545;
+    font-weight: bold;
+    margin: 0;
 }
 
-#assignments {
-    margin-top: 15px;
+
+/* ==========================================
+   Assignment List
+   ========================================== */
+
+.assignment-list {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
 }
 
 .assignment-item {
-    background-color: #ecf0f1;
+    background-color: #f8f9fa;
+    border-left: 5px solid #193b60;
+    border-radius: 5px;
     padding: 15px;
     margin-bottom: 15px;
-    border-left: 5px solid #3498db;
-    border-radius: 5px;
+    overflow-wrap: anywhere;
 }
 
 .assignment-item h3 {
-    color: #2c3e50;
-    margin-bottom: 8px;
+    color: #193b60;
+    margin-top: 0;
+    margin-bottom: 10px;
 }
 
 .assignment-item p {
-    margin-bottom: 5px;
+    margin: 5px 0;
 }
 
-footer {
-    text-align: center;
-    padding: 20px;
-    color: #777;
-}
 
-@media (max-width: 600px) {
-    main {
-        margin: 15px auto;
-        padding: 10px;
-    }
-
-    section {
-        padding: 15px;
-    }
-
-    header h1 {
-        font-size: 24px;
-    }
-}
-
-/* Sprint 2: Completed assignments */
+/* ==========================================
+   Assignment Completion
+   ========================================== */
 
 .assignment-item.completed {
     background-color: #e8f5e9;
@@ -150,9 +230,6 @@ footer {
     background-color: #219150;
 }
 
-/* Sprint 2: Assignment deletion */
-
-/* Position assignment buttons next to each other */
 .assignment-buttons {
     display: flex;
     flex-wrap: wrap;
@@ -160,7 +237,11 @@ footer {
     margin-top: 10px;
 }
 
-/* Red delete button */
+
+/* ==========================================
+   Assignment Deletion
+   ========================================== */
+
 .assignment-item .delete-button {
     background-color: #dc3545;
     color: white;
@@ -170,10 +251,11 @@ footer {
     cursor: pointer;
 }
 
-/* Delete button hover effect */
 .assignment-item .delete-button:hover {
     background-color: #b02a37;
 }
+
+
 /* ==========================================
    Assignment Calendar
    ========================================== */
@@ -184,8 +266,6 @@ footer {
     margin-bottom: 20px;
     border-radius: 8px;
 }
-
-/* Calendar navigation */
 
 .calendar-navigation {
     display: flex;
@@ -213,8 +293,6 @@ footer {
     margin: 0;
 }
 
-/* Seven-column calendar grid */
-
 .calendar-weekdays,
 .calendar-grid {
     display: grid;
@@ -228,8 +306,6 @@ footer {
     padding: 10px 0;
 }
 
-/* Individual calendar days */
-
 .calendar-day {
     min-height: 90px;
     padding: 8px;
@@ -237,21 +313,16 @@ footer {
     border-radius: 5px;
     background-color: #f8f9fa;
     overflow-wrap: anywhere;
-    box-sizing: border-box;
 }
 
 .calendar-day.empty {
     background-color: #eeeeee;
 }
 
-/* Highlight today's date */
-
 .calendar-day.today {
     border: 2px solid #193b60;
     background-color: #eaf2ff;
 }
-
-/* Assignments displayed on calendar */
 
 .calendar-assignment {
     background-color: #193b60;
@@ -266,8 +337,6 @@ footer {
     background-color: #27ae60;
     text-decoration: line-through;
 }
-
-/* Calendar legend */
 
 .calendar-legend {
     display: flex;
@@ -292,30 +361,9 @@ footer {
     background-color: #27ae60;
 }
 
-/* Mobile calendar layout */
 
-@media screen and (max-width: 600px) {
-
-    .calendar-day {
-        min-height: 65px;
-        padding: 3px;
-    }
-
-    .calendar-assignment {
-        font-size: 10px;
-        padding: 3px;
-    }
-
-    .calendar-weekdays div {
-        font-size: 12px;
-    }
-
-    .calendar-navigation button {
-        padding: 8px;
-    }
-}
 /* ==========================================
-   Personal Notes Section
+   Personal Notes
    ========================================== */
 
 .notes-section {
@@ -324,8 +372,6 @@ footer {
     margin-bottom: 20px;
     border-radius: 8px;
 }
-
-/* Personal notes form */
 
 #noteForm {
     display: flex;
@@ -344,7 +390,6 @@ footer {
     padding: 10px;
     border: 1px solid #ccc;
     border-radius: 5px;
-    box-sizing: border-box;
     font-family: inherit;
     font-size: 16px;
 }
@@ -367,8 +412,6 @@ footer {
     background-color: #285580;
 }
 
-/* Saved personal notes */
-
 .note-item {
     background-color: #f8f9fa;
     border-left: 5px solid #193b60;
@@ -380,6 +423,7 @@ footer {
 .note-item h3 {
     color: #193b60;
     margin-top: 0;
+    overflow-wrap: anywhere;
 }
 
 .note-content {
@@ -387,8 +431,6 @@ footer {
     overflow-wrap: anywhere;
     line-height: 1.6;
 }
-
-/* Delete note button */
 
 .note-delete-button {
     background-color: #dc3545;
@@ -404,19 +446,70 @@ footer {
     background-color: #b02a37;
 }
 
-/* Note validation message */
-
 #noteErrorMessage {
     color: #dc3545;
     font-weight: bold;
+    margin: 0;
 }
 
-/* Mobile layout */
+
+/* ==========================================
+   Mobile Responsive Styling
+   ========================================== */
 
 @media screen and (max-width: 600px) {
 
+    header h1 {
+        font-size: 24px;
+    }
+
+    main {
+        padding: 0 10px;
+    }
+
+    .dashboard-section,
+    .assignment-form,
+    .assignment-list,
+    .calendar-section,
     .notes-section {
         padding: 15px;
+    }
+
+    /* Dashboard displays two cards per row */
+    .dashboard-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .dashboard-card h3 {
+        font-size: 28px;
+    }
+
+    .dashboard-card p {
+        font-size: 14px;
+    }
+
+    /* Smaller calendar cells */
+    .calendar-day {
+        min-height: 65px;
+        padding: 3px;
+    }
+
+    .calendar-assignment {
+        font-size: 10px;
+        padding: 3px;
+    }
+
+    .calendar-weekdays div {
+        font-size: 12px;
+    }
+
+    .calendar-navigation button {
+        padding: 8px;
+    }
+
+    .calendar-navigation h3 {
+        font-size: 16px;
     }
 
     .note-item {
